@@ -1,5 +1,5 @@
-function isOldEnoughToDrive(age: number) {
-  // your code here
+function isOldEnoughToDrive(age: number): boolean {
+  return age >= 16;
 }
 
 export {};

@@ -1,4 +1,3 @@
 function isEqualTo(a, b) {
-  // your code here
-  return false;
+  return a === b;
 }

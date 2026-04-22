@@ -1,3 +1,3 @@
 function printUserBadge(name, level) {
-  // your code here
+  console.log(`${name} - Level ${level}`);
 }

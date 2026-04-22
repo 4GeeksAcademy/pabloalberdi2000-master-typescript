@@ -1,4 +1,3 @@
-function getElementsUpTo(array, n, arg3) {
-  // your code here
-  return '';
+function getElementsUpTo(array, n) {
+  return array.slice(0, n);
 }

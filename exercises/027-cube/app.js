@@ -1,4 +1,3 @@
 function cube(n) {
-  // your code here
-  return 0;
+  return n * n * n;
 }

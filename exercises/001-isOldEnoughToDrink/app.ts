@@ -1,5 +1,5 @@
-function isOldEnoughToDrink(age: number) {
-  // your code here
+function isOldEnoughToDrink(age: number): boolean {
+  return age >= 21;
 }
 
 export {};

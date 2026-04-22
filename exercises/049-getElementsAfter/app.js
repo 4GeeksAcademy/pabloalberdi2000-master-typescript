@@ -1,4 +1,3 @@
-function getElementsAfter(array, n, arg3) {
-  // your code here
-  return '';
+function getElementsAfter(array, n) {
+  return array.slice(n + 1);
 }

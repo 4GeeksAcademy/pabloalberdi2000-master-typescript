@@ -1,4 +1,5 @@
-function computeAverageOfNumbers(nums, arg2, arg3) {
-  // your code here
-  return 0;
+function computeAverageOfNumbers(nums) {
+  if (nums.length === 0) return 0;
+  const sum = nums.reduce((acc, num) => acc + num, 0);
+  return sum / nums.length;
 }

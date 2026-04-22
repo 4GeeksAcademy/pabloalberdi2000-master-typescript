@@ -1,4 +1,3 @@
 function average(a, b) {
-  // your code here
-  return 0;
+  return (a + b) / 2;
 }

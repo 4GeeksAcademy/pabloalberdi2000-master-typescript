@@ -1,4 +1,3 @@
 function isEvenLength(word) {
-  // your code here
-  return false;
+  return word.length % 2 === 0;
 }

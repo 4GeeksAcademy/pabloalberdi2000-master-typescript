@@ -1,4 +1,3 @@
 function computePower(num, exponent) {
-  // your code here
-  return 0;
+  return Math.pow(num, exponent);
 }

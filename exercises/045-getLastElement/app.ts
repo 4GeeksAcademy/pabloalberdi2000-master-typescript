@@ -1,6 +1,5 @@
-function getLastElement(array: unknown[], arg2: unknown): number {
-  // your code here
-    return 0;
+function getLastElement(array: unknown[]): unknown {
+  return array[array.length - 1];
 }
 
 export {};

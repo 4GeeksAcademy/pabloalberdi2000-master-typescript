@@ -1,6 +1,5 @@
-function getFirstElement(array: unknown[]): unknown[] {
-  // your code here
-    return [];
+function getFirstElement(array: unknown[]): unknown {
+  return array[0];
 }
 
 export {};

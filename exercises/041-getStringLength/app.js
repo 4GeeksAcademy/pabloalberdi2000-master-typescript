@@ -1,4 +1,7 @@
 function getStringLength(string) {
-  // your code here
-  return 0;
+  let count = 0;
+  while (string[count] !== undefined) {
+    count++;
+  }
+  return count;
 }

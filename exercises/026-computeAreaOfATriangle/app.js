@@ -1,4 +1,3 @@
-function computeAreaOfATriangle(a, b) {
-  // your code here
-  return 0;
+function computeAreaOfATriangle(base, height) {
+  return (base * height) / 2;
 }

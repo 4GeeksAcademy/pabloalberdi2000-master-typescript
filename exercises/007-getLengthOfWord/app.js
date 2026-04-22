@@ -1,4 +1,3 @@
 function getLengthOfWord(word) {
-  // your code here
-  return 0;
+  return word.length;
 }

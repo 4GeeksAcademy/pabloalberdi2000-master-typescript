@@ -1,4 +1,3 @@
 function areBothOdd(a, b) {
-  // your code here
-  return false;
+  return a % 2 !== 0 && b % 2 !== 0;
 }

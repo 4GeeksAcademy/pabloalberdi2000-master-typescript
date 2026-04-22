@@ -1,4 +1,3 @@
 function isEven(num) {
-  // your code here
-  return false;
+  return num % 2 === 0;
 }

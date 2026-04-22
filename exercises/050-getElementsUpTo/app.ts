@@ -1,6 +1,5 @@
-function getElementsUpTo(array: unknown[], n: unknown, arg3: number): string {
-  // your code here
-  return '';
+function getElementsUpTo(array: unknown[], n: number): unknown[] {
+  return array.slice(0, n);
 }
 
 export {};

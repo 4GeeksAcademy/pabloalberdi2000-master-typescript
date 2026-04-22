@@ -1,6 +1,6 @@
-function addToBack(arr: unknown[], element: number): string {
-  // your code here
-  return '';
+function addToBack(arr: unknown[], element: unknown): unknown[] {
+  arr.push(element);
+  return arr;
 }
 
 export {};

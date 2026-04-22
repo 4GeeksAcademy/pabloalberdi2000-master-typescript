@@ -1,3 +1,3 @@
 function getFirstElement(array) {
-  // your code here
+  return array[0];
 }

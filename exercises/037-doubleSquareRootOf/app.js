@@ -1,4 +1,3 @@
 function doubleSquareRootOf(num) {
-  // your code here
-  return 0;
+  return Math.sqrt(num) * 2;
 }
