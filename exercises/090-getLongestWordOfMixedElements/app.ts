@@ -1,6 +1,8 @@
 function getLongestWordOfMixedElements(arr: unknown[]): string {
-  // your code here
-  return '';
+  const words = arr.filter((el) => typeof el === 'string') as string[];
+  return words.reduce((longest, current) =>
+    current.length > longest.length ? current : longest
+  );
 }
 
 export {};

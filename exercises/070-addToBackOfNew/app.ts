@@ -1,6 +1,5 @@
-function addToBackOfNew(arr: unknown[], element: number): unknown[] {
-  // your code here
-  return [];
+function addToBackOfNew(arr: unknown[], element: unknown): unknown[] {
+  return [...arr, element];
 }
 
 export {};

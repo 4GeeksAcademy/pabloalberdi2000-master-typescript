@@ -1,6 +1,5 @@
-function filterEvenLengthWords(words: unknown[], arg2: string): number {
-  // your code here
-    return 0;
+function filterEvenLengthWords(words: unknown[]): unknown[] {
+  return (words as string[]).filter((word) => word.length % 2 === 0);
 }
 
 export {};

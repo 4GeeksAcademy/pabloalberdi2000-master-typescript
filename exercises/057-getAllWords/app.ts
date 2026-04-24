@@ -1,6 +1,5 @@
-function getAllWords(str: string): string {
-  // your code here
-  return '';
+function getAllWords(str: string): string[] {
+  return str.split(' ');
 }
 
 export {};

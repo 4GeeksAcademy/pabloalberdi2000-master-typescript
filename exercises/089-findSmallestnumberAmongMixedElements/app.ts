@@ -1,6 +1,6 @@
-function findSmallestNumberAmongMixedElements(arr: unknown[], arg2: string, arg3: number, arg4: unknown): number {
-  // your code here
-  return 0;
+function findSmallestNumberAmongMixedElements(arr: unknown[]): number {
+  const numbers = arr.filter((el) => typeof el === 'number') as number[];
+  return Math.min(...numbers);
 }
 
 export {};

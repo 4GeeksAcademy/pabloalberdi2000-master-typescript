@@ -1,6 +1,6 @@
-function removeFromFront(arr: unknown[], arg2: unknown): string {
-  // your code here
-  return '';
+function removeFromFront(arr: unknown[]): unknown[] {
+  arr.shift();
+  return arr;
 }
 
 export {};

@@ -1,6 +1,5 @@
-function removeFromFrontOfNew(arr: unknown[], arg2: unknown): string {
-  // your code here
-  return '';
+function removeFromFrontOfNew(arr: unknown[]): unknown[] {
+  return arr.slice(1);
 }
 
 export {};

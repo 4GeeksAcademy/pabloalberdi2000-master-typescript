@@ -1,6 +1,5 @@
-function getLengthOfShortestElement(arr: unknown[], arg2: string): number {
-  // your code here
-  return 0;
+function getLengthOfShortestElement(arr: unknown[]): number {
+  return Math.min(...(arr as string[]).map((el) => (el as string).length));
 }
 
 export {};

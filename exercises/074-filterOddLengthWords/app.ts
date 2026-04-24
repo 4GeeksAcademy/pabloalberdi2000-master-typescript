@@ -1,6 +1,5 @@
-function filterOddLengthWords(words: unknown[]): number {
-  // your code here
-    return 0;
+function filterOddLengthWords(words: unknown[]): unknown[] {
+  return (words as string[]).filter((word) => word.length % 2 === 1);
 }
 
 export {};

@@ -1,6 +1,5 @@
-function getLargestElement(arr: unknown[], arg2: unknown): number {
-  // your code here
-  return 0;
+function getLargestElement(arr: unknown[]): number {
+  return Math.max(...(arr as number[]));
 }
 
 export {};

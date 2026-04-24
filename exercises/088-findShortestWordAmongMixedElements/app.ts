@@ -1,6 +1,8 @@
-function findShortestWordAmongMixedElements(arr: unknown[], arg2: string, arg3: number, arg4: string): string {
-  // your code here
-  return '';
+function findShortestWordAmongMixedElements(arr: unknown[]): string {
+  const words = arr.filter((el) => typeof el === 'string') as string[];
+  return words.reduce((shortest, current) =>
+    current.length < shortest.length ? current : shortest
+  );
 }
 
 export {};

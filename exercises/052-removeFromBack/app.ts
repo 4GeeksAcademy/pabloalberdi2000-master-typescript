@@ -1,6 +1,6 @@
-function removeFromBack(arr: unknown[], arg2: number, arg3: unknown): string {
-  // your code here
-  return '';
+function removeFromBack(arr: unknown[]): unknown[] {
+  arr.pop();
+  return arr;
 }
 
 export {};

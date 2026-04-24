@@ -1,6 +1,5 @@
-function filterEvenElements(arr: unknown[], arg2: unknown): unknown[] {
-  // your code here
-  return [];
+function filterEvenElements(arr: unknown[]): unknown[] {
+  return (arr as number[]).filter((num) => num % 2 === 0);
 }
 
 export {};

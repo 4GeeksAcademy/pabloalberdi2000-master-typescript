@@ -1,6 +1,5 @@
-function computeSumOfAllElements(arr: unknown[], arg2: unknown): number {
-  // your code here
-  return 0;
+function computeSumOfAllElements(arr: unknown[]): number {
+  return (arr as number[]).reduce((sum, num) => sum + num, 0);
 }
 
 export {};

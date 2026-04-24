@@ -1,6 +1,5 @@
-function keep(arr: unknown[], keeper: number, arg3: unknown, arg4: number): string {
-  // your code here
-  return '';
+function keep(arr: unknown[], keeper: unknown): unknown[] {
+  return arr.filter((element) => element === keeper);
 }
 
 export {};

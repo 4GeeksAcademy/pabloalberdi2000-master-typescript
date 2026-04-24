@@ -1,6 +1,5 @@
-function removeElement(arr: unknown[], n: unknown, arg3: number): unknown[] {
-  // your code here
-  return [];
+function removeElement(arr: unknown[], discarder: unknown): unknown[] {
+  return arr.filter((element) => element !== discarder);
 }
 
 export {};

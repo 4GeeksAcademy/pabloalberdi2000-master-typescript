@@ -1,6 +1,5 @@
-function computeProductOfAllElements(arr: unknown[], arg2: unknown): number {
-  // your code here
-  return 0;
+function computeProductOfAllElements(arr: unknown[]): number {
+  return (arr as number[]).reduce((acc, num) => acc * num, 1);
 }
 
 export {};

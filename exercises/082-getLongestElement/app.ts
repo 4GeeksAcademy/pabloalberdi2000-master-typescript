@@ -1,6 +1,7 @@
 function getLongestElement(arr: unknown[]): string {
-  // your code here
-  return '';
+  return (arr as string[]).reduce((longest, current) =>
+    (current as string).length > (longest as string).length ? current : longest
+  ) as string;
 }
 
 export {};

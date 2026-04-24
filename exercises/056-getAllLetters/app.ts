@@ -1,6 +1,5 @@
-function getAllLetters(str: string): string {
-  // your code here
-  return '';
+function getAllLetters(str: string): string[] {
+  return str.split('');
 }
 
 export {};

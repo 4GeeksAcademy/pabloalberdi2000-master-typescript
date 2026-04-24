@@ -1,6 +1,6 @@
 function getLargestNumberAmongMixedElements(arr: unknown[]): number {
-  // your code here
-  return 0;
+  const numbers = arr.filter((el) => typeof el === 'number') as number[];
+  return Math.max(...numbers);
 }
 
 export {};

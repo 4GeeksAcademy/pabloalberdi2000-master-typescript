@@ -1,6 +1,5 @@
-function addToFrontOfNew(arr: unknown[], element: number): unknown[] {
-  // your code here
-  return [];
+function addToFrontOfNew(arr: unknown[], element: unknown): unknown[] {
+  return [element, ...arr];
 }
 
 export {};

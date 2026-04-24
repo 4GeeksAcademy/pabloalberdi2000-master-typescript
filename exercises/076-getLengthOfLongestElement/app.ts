@@ -1,6 +1,5 @@
-function getLengthOfLongestElement(arr: unknown[], arg2: string): number {
-  // your code here
-  return 0;
+function getLengthOfLongestElement(arr: unknown[]): number {
+  return Math.max(...(arr as string[]).map((el) => (el as string).length));
 }
 
 export {};
